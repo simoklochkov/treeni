@@ -1,0 +1,79 @@
+{
+  "configVersion": 1,
+  "timestamp": 1798030436374,
+  "index": "/treeni/index.html",
+  "assetGroups": [
+    {
+      "name": "app",
+      "installMode": "prefetch",
+      "updateMode": "prefetch",
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "urls": [
+        "/treeni/favicon.ico",
+        "/treeni/index.html",
+        "/treeni/main-XJCJFA34.js",
+        "/treeni/manifest.webmanifest",
+        "/treeni/styles-RWEMRPC2.css"
+      ],
+      "patterns": []
+    },
+    {
+      "name": "assets",
+      "installMode": "lazy",
+      "updateMode": "prefetch",
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "urls": [
+        "/treeni/icons/icon-128x128.png",
+        "/treeni/icons/icon-144x144.png",
+        "/treeni/icons/icon-152x152.png",
+        "/treeni/icons/icon-180x180.png",
+        "/treeni/icons/icon-192x192.png",
+        "/treeni/icons/icon-384x384.png",
+        "/treeni/icons/icon-512x512.png",
+        "/treeni/icons/icon-72x72.png",
+        "/treeni/icons/icon-96x96.png"
+      ],
+      "patterns": []
+    }
+  ],
+  "dataGroups": [],
+  "hashTable": {
+    "/treeni/favicon.ico": "9c39f434fe1261f68c5e3eefdf734630d99c5670",
+    "/treeni/icons/icon-128x128.png": "0f179f3315b96f18b854092f7dade3678451d67a",
+    "/treeni/icons/icon-144x144.png": "03a8e3fb52c584bc22ab688f66e0dd60cd092cac",
+    "/treeni/icons/icon-152x152.png": "aa0c7b2b4039bb87cadaabe8404c14c15d4d7064",
+    "/treeni/icons/icon-180x180.png": "8d6039e9d9c340a74e2b6db117c3d40b93e45bcf",
+    "/treeni/icons/icon-192x192.png": "4507417d5fdcd5ba9f6352bd009c07a0f9ec0c7d",
+    "/treeni/icons/icon-384x384.png": "0f43927ac2178143d5d2bf103db9023695d9a136",
+    "/treeni/icons/icon-512x512.png": "1c139ab37f327857055f643584e8aecb69cdc6f3",
+    "/treeni/icons/icon-72x72.png": "876fffbb04602809c0bcb044240d6fb9e01fca30",
+    "/treeni/icons/icon-96x96.png": "392526a80eb4620c6c1b32308a17be086c8ea781",
+    "/treeni/index.html": "f4c2cf3e585a06c3fc4785cd9d8025a2feaf360b",
+    "/treeni/main-XJCJFA34.js": "030470e127f8e847140e02877a508198a2b5c855",
+    "/treeni/manifest.webmanifest": "9071b0fc86b2ba3ea2fb95f5fea011c4ede2e247",
+    "/treeni/styles-RWEMRPC2.css": "0df25a03040c71c4e2945d7e31f8a8af13710784"
+  },
+  "navigationUrls": [
+    {
+      "positive": true,
+      "regex": "^\\/.*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*\\.[^/]*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*__[^/]*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*__[^/]*\\/.*$"
+    }
+  ],
+  "navigationRequestStrategy": "performance"
+}
