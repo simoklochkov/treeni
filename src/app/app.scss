@@ -1,0 +1,365 @@
+:host {
+    display: block;
+    min-height: 100dvh;
+    background: #0c0d10;
+    color: #f5f5f5;
+}
+
+.app {
+    max-width: 520px;
+    margin: 0 auto;
+    padding: 20px 16px 40px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    margin: 0;
+}
+
+button {
+    border: none;
+    cursor: pointer;
+    font: inherit;
+    touch-action: manipulation;
+}
+
+button:disabled {
+    opacity: 0.3;
+    cursor: default;
+}
+
+.reset-button {
+    background: #222329;
+    color: white;
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    font-size: 25px;
+}
+
+// ÄÄNIASETUKSET
+
+.settings-bar {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 16px;
+}
+
+.setting-button {
+    flex: 1;
+    background: #17181d;
+    border: 1px solid #2c2d34;
+    color: #a1a1aa;
+    padding: 12px 8px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.setting-button.enabled {
+    border-color: #166534;
+    color: #86efac;
+    background: #14251b;
+}
+
+.screen-status {
+    text-align: center;
+    font-size: 11px;
+    color: #a1a1aa;
+    margin-bottom: 16px;
+}
+
+// TREENIN KOKONAISAIKA
+
+.overview {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.overview div {
+    flex: 1;
+    background: #17181d;
+    border-radius: 14px;
+    padding: 16px;
+}
+
+.overview span {
+    display: block;
+    color: #91919b;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.overview strong {
+    display: block;
+    font-size: 30px;
+    margin-top: 6px;
+    font-variant-numeric: tabular-nums;
+}
+
+// EDISTYMISPALKKI
+
+.progress-track {
+    height: 6px;
+    background: #282930;
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 16px 0 24px;
+}
+
+.progress-fill {
+    height: 100%;
+    background: #f97316;
+    transition: width 0.3s;
+}
+
+// AJASTIN
+
+.timer-card {
+    background: #17181d;
+    border: 1px solid #2c2d34;
+    border-radius: 24px;
+    padding: 28px 18px 20px;
+    text-align: center;
+}
+
+.section-label {
+    color: #f97316;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+h2 {
+    font-size: 26px;
+    margin: 16px 0;
+}
+
+.timer {
+    font-size: clamp(64px, 18vw, 100px);
+    font-weight: 800;
+    letter-spacing: -4px;
+    line-height: 1.2;
+    font-variant-numeric: tabular-nums;
+}
+
+.status {
+    color: #8c8d96;
+    font-size: 11px;
+    letter-spacing: 3px;
+    margin-bottom: 28px;
+}
+
+// PAINIKKEET
+
+.primary-button {
+    width: 100%;
+    min-height: 58px;
+    background: #f97316;
+    color: white;
+    border-radius: 14px;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 12px;
+}
+
+.primary-button:active {
+    background: #c2410c;
+}
+
+.secondary-button {
+    background: #292a31;
+    color: white;
+    min-width: 54px;
+    border-radius: 14px;
+    font-size: 20px;
+}
+
+.controls {
+    display: flex;
+    gap: 10px;
+}
+
+// HELVETIN RYHMÄT
+
+.groups {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.group {
+    padding: 18px 10px;
+    border-radius: 14px;
+}
+
+.group span {
+    display: block;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.group strong {
+    font-size: 17px;
+    overflow-wrap: anywhere;
+}
+
+.group-one {
+    background: #172e4a;
+    color: #93c5fd;
+}
+
+.group-two {
+    background: #482020;
+    color: #fca5a5;
+}
+
+// MANUAALISET HARJOITUKSET
+
+.manual-text {
+    font-size: 42px;
+    font-weight: 800;
+    color: #f97316;
+    margin: 24px 0;
+}
+
+.manual p {
+    color: #a1a1aa;
+    margin-bottom: 28px;
+}
+
+// SEURAAVA HARJOITUS
+
+.next-card {
+    background: #17181d;
+    border-radius: 16px;
+    padding: 18px;
+    margin: 16px 0 28px;
+}
+
+.next-card span {
+    display: block;
+    color: #92929c;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+.next-card strong {
+    display: block;
+    font-size: 19px;
+}
+
+.next-card small {
+    display: block;
+    color: #a1a1aa;
+    margin-top: 5px;
+}
+
+// TREENIOHJELMA
+
+.program-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.program-header span {
+    color: #92929c;
+    font-size: 13px;
+}
+
+.program-step {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 12px;
+    border: 1px solid transparent;
+    background: #17181d;
+    border-radius: 12px;
+    margin-bottom: 7px;
+}
+
+.step-number {
+    display: grid;
+    place-items: center;
+    background: #282930;
+    width: 32px;
+    height: 32px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    font-size: 12px;
+}
+
+.step-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.step-info strong {
+    font-size: 14px;
+}
+
+.step-info small {
+    display: block;
+    color: #92929c;
+    font-size: 11px;
+    margin-top: 4px;
+}
+
+.step-time {
+    font-size: 12px;
+    color: #a1a1aa;
+    flex-shrink: 0;
+}
+
+.program-step.active {
+    border-color: #f97316;
+    background: #2b1d15;
+}
+
+.active .step-number {
+    background: #f97316;
+    color: white;
+}
+
+.program-step.completed {
+    opacity: 0.45;
+}
+
+.completed .step-number {
+    background: #166534;
+    color: white;
+}
+
+// KOKO OHJELMAN NÄYTTÄMINEN
+
+.expand-button {
+    width: 100%;
+    background: #17181d;
+    color: #a1a1aa;
+    border: 1px solid #2c2d34;
+    border-radius: 12px;
+    padding: 14px;
+    margin-top: 10px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.expand-button:hover {
+    background: #222329;
+    color: white;
+}
